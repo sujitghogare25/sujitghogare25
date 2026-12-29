@@ -32,11 +32,11 @@
 
 ## 📄 My Resume
 
-<a href="./src/Sujit_Ghogare_cv%283%29.pdf" target="_blank">
+<a href="./src/Sujit_Ghogare_cv %283%29.pdf" target="_blank">
   <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Resume"/>
 </a>
 
-<a href="./src/Sujit_Ghogare_cv%283%29.pdf" download>
+<a href="./src/Sujit_Ghogare_cv %283%29.pdf" download>
   <img src="https://img.shields.io/badge/Download_Resume-Download-blue?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download Resume"/>
 </a>
 
